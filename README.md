@@ -149,6 +149,7 @@ its licence travels in [`NOTICE`](NOTICE) and inside the image.
 <p align="center">
   <a href="https://github.com/spencernorton/helios">Helios</a> ·
   <a href="https://github.com/spencernorton/apsis-messenger">Apsis Messenger</a> ·
+  <a href="https://github.com/spencernorton/mailbox">Mailbox</a> ·
   <a href="https://github.com/spencernorton/DH-Waypoint">DH-Waypoint</a> ·
   <a href="https://github.com/spencernorton/armiger">Armiger</a> ·
   <a href="https://github.com/spencernorton/arrmes">Arrmes</a> ·
